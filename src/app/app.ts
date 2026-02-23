@@ -1,5 +1,6 @@
 import { Component, signal } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Invoice } from "./invoice/invoice/invoice";
 
 @Component({
   selector: 'app-root',
